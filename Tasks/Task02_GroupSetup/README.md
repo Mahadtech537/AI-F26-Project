@@ -2,10 +2,10 @@
 
 Complete [Task 01](../Task01_GithubProfile/README.md) first.
 
-| Part                        | Who                   | Form                             |
-| --------------------------- | --------------------- | -------------------------------- |
-| 02A: Group repository       | One student per group | [Submit 02A](TASK_02A_FORM_LINK) |
-| 02B: Setup check and branch | Every student         | [Submit 02B](TASK_02B_FORM_LINK) |
+| Part                        | Who                   | Form                                              |
+| --------------------------- | --------------------- | ------------------------------------------------- |
+| 02A: Group repository       | One student per group | [Submit 02A](https://forms.gle/MRPDnjndAhSDnaLE7) |
+| 02B: Setup check and branch | Every student         | [Submit 02B](https://forms.gle/Nz6X3k7Ccy6XvB1d9) |
 
 Steps 1 to 4 of Task 02B can be done at any time. Creating your branch (step 5) needs the repository from Task 02A.
 
@@ -113,7 +113,7 @@ If `code` is not found on macOS, press Cmd + Shift + P in VS Code and run **Shel
 
 > **Make it readable:** before taking the screenshot, press **Ctrl** and **+** (macOS: **Cmd** and **+**) two or three times to enlarge VS Code and the terminal text. Drag the terminal taller so the whole output is visible. Ctrl/Cmd and **-** zooms out.
 
-Capture the whole VS Code window (Windows: **Win + Shift + S**, macOS: **Cmd + Shift + 4**). Upload **one image** to the [02B form](TASK_02B_FORM_LINK) and select your roll number.
+Capture the whole screen VS Code window and Windows Taskbar (Windows: **Win + Shift + S**, macOS: **Cmd + Shift + 4**). Upload **one image** to the [02B form](https://forms.gle/Nz6X3k7Ccy6XvB1d9) and select your roll number.
 
 You can submit only once, and your roll number then leaves the list. Do not select anyone else's. If yours is missing and you have not submitted, contact your instructor.
 
