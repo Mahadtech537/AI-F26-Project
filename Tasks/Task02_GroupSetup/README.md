@@ -23,7 +23,7 @@ Groups have 2 to 4 students. You do not need a project idea yet.
 
 **Name format:** `AI-F26-Project-` followed by the last 3 digits of each member's roll number, smallest first, joined with hyphens.
 
-Example: members ending in 031, 007 and 012 use `AI-F26-Project-007-012-031`
+Example: members ending in 031, 131 and 012 use `AI-F26-Project-012-031-131`
 
 ### 2. Add your group members as collaborators
 
@@ -119,19 +119,34 @@ You can submit only once, and your roll number then leaves the list. Do not sele
 
 ### 5. Create your branch and profile file
 
-Do this after your group's repository exists and you have accepted the invitation. Do not fork.
+Do this after your group's repository exists and you have accepted the collaborator invitation. **Do not fork** the repository.
 
-Your branch name is `firstname-code`, where the code is the last 3 digits of your roll number, for example `ali-007`.
+Your branch name must follow `firstname-code`, where `firstname` is your first name in lowercase and `code` is the last 3 digits of your roll number (for example, if your name is **mussab Khan** and your roll number is `24014119-131`, your branch name is `mussab-131`).
+
+#### 1. Clone your group repository
+
+Open the VS Code terminal (not inside `AiLabs` — move to Desktop or your projects folder first, e.g. `cd ~/Desktop`) and run:
 
 ```bash
 git clone REPOSITORY-LINK
 cd REPOSITORY-NAME
-git switch -c firstname-code
-mkdir -p members
-code members/YOUR-ROLL-NUMBER.md
 ```
 
-Write this in the file and save it (Ctrl/Cmd + S):
+Replace `REPOSITORY-LINK` with your group's GitHub URL and `REPOSITORY-NAME` with the repository folder name (for example `AI-F26-Project-131-012-031`).
+
+#### 2. Create and switch to your branch
+
+```bash
+git switch -c mussab-131
+```
+
+_(Replace `mussab-131` with your own `firstname-code`.)_
+
+#### 3. Create your profile file in the `members` folder
+
+1. Create a folder named `members` inside the repository (in VS Code Explorer, or run `mkdir -p members`).
+2. Inside the `members` folder, create a file named `YOUR-ROLL-NUMBER.md` (for example `members/24014119-131.md`).
+3. Open that file, paste the following with your own details, and save (**Ctrl + S** / **Cmd + S**):
 
 ```markdown
 # Your Full Name
@@ -140,7 +155,11 @@ Write this in the file and save it (Ctrl/Cmd + S):
 - GitHub: https://github.com/your-username
 ```
 
-The repository is public, so do not add your phone number or email. Then run:
+> The repository is public, so do **not** add your phone number or email.
+
+#### 4. Commit and push your branch
+
+Run the following commands in the VS Code terminal (replace `YOUR-ROLL-NUMBER` and `mussab-131` with yours):
 
 ```bash
 git add members
@@ -148,9 +167,16 @@ git commit -m "Add profile for YOUR-ROLL-NUMBER"
 git push -u origin firstname-code
 ```
 
-A sign-in window may open on your first push. Sign in with your own GitHub account.
+A GitHub sign-in window may open on your first push. Sign in with your own GitHub account.
 
-Finally, on GitHub, open a **pull request** from your branch into `main` and merge it using **Create a merge commit**. Do **not** delete your branch.
+#### 5. Open a Pull Request and merge into `main`
+
+1. Open your group repository on GitHub in your browser.
+2. Click the **Pull requests** tab, then click **New pull request**.
+3. Set **base** to `main` and **compare** to your branch (for example `mussab-131`).
+4. Click **Create pull request**, add a short title (for example `Add profile for 24014119-131`), and click **Create pull request** again.
+5. Click the dropdown arrow on **Merge pull request**, choose **Create a merge commit**, and click **Confirm merge**.
+6. **Do not delete your branch** after merging — your branch must remain on GitHub.
 
 ## Done when
 
